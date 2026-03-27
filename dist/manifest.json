@@ -1,0 +1,56 @@
+{
+  "name": "Sunnah Daily — Pendamping Ibadah Harian",
+  "short_name": "Sunnah Daily",
+  "description": "Pendamping ibadah harian yang tenang, ringan, dan tidak menghakimi. Tracker sholat, Al-Qur'an, dzikir, doa, hadits, dan tasbih digital.",
+  "theme_color": "#3d7a4f",
+  "background_color": "#1a2e1f",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "id": "/",
+  "categories": ["lifestyle", "education"],
+  "dir": "ltr",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Al-Qur'an",
+      "short_name": "Qur'an",
+      "url": "/quran",
+      "icons": [{ "src": "/icon-512.png", "sizes": "512x512" }]
+    },
+    {
+      "name": "Tasbih Digital",
+      "short_name": "Tasbih",
+      "url": "/tasbih",
+      "icons": [{ "src": "/icon-512.png", "sizes": "512x512" }]
+    },
+    {
+      "name": "Dzikir & Doa",
+      "short_name": "Dzikir",
+      "url": "/dzikir",
+      "icons": [{ "src": "/icon-512.png", "sizes": "512x512" }]
+    }
+  ]
+}
